@@ -3,55 +3,57 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mi cesta - La Trastienda</title>
+  <title>Cesta - La Trastienda</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./css/estilo.css">
 </head>
 <body>
 
   <header>
-    <h1>Mi cesta · 2 artículos</h1>
+    <a href="index.html">La Trastienda</a>
+    <button type="button" aria-label="Buscar">🔍</button>
+    <button type="button" aria-label="Abrir menú">☰</button>
   </header>
 
   <main>
-    <section>
-      <h2>Artículos en tu cesta</h2>
+    <h1>Mi cesta · 2 artículos</h1>
 
-      <article>
-        <img src="img/paciente-silenciosa.jpg" alt="Portada de La paciente silenciosa" width="80" height="120">
-        <h3>La paciente silenciosa</h3>
-        <p>Alex Michaelides · Tapa dura</p>
+    <section>
+      <h2>Productos</h2>
+      <article class="card">
+        <h3 class="card-title">La paciente silenciosa</h3>
+        <p class="card-author">Alex Michaelides</p>
+        <p class="card-price">19,90 €</p>
         <div>
-          <button type="button" aria-label="Quitar un ejemplar de La paciente silenciosa">−</button>
+          <button type="button" aria-label="Restar unidad">−</button>
           <span>1</span>
-          <button type="button" aria-label="Añadir un ejemplar de La paciente silenciosa">+</button>
+          <button type="button" aria-label="Sumar unidad">+</button>
         </div>
-        <p>19,90 €</p>
       </article>
 
-      <article>
-        <img src="img/silencio-ciudad-blanca.jpg" alt="Portada de El silencio de la ciudad blanca" width="80" height="120">
-        <h3>El silencio de la ciudad blanca</h3>
-        <p>Eva García Sáenz de Urturi · Ebook</p>
+      <article class="card">
+        <h3 class="card-title">Reina Roja</h3>
+        <p class="card-author">Juan Gómez-Jurado</p>
+        <p class="card-price">20,90 €</p>
         <div>
-          <button type="button" aria-label="Quitar un ejemplar de El silencio de la ciudad blanca">−</button>
+          <button type="button" aria-label="Restar unidad">−</button>
           <span>1</span>
-          <button type="button" aria-label="Añadir un ejemplar de El silencio de la ciudad blanca">+</button>
+          <button type="button" aria-label="Sumar unidad">+</button>
         </div>
-        <p>9,99 €</p>
       </article>
     </section>
 
     <section>
-      <h2>Resumen del pedido</h2>
+      <h2>Resumen</h2>
       <dl>
         <dt>Subtotal</dt>
-        <dd>29,89 €</dd>
-
+        <dd>40,80 €</dd>
         <dt>Envío</dt>
         <dd>Gratis</dd>
-
         <dt>Total</dt>
-        <dd>29,89 €</dd>
+        <dd>40,80 €</dd>
       </dl>
       <button type="button">Tramitar pedido</button>
     </section>
